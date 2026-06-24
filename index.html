@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>LG Sound Suite — Immersive Experience</title>
+<meta name="description" content="An interactive demo of LG Sound Suite — Dolby Atmos FlexConnect spatial audio you can hear move around the room. Best with headphones." />
+<link rel="icon" type="image/svg+xml" href="iso.svg" />
+
+<!-- Social share preview. TODO(deploy): set the absolute domain in og:url / og:image / twitter:image
+     to the live cPanel URL, then re-scrape in the FB / LinkedIn / X debuggers. Crawlers don't run the
+     JS app, so these static tags + og-image.jpg carry the preview. -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="LG Sound Suite" />
+<meta property="og:title" content="LG Sound Suite — Spatial Sound That Follows You" />
+<meta property="og:description" content="An interactive demo of LG Sound Suite — Dolby Atmos FlexConnect spatial audio you can hear move around the room. Best with headphones." />
+<meta property="og:image" content="https://www.nextlatam.com/lg-sound-suite/og-image.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:url" content="https://www.nextlatam.com/lg-sound-suite/" />
+<meta property="og:locale" content="en_CA" />
+<meta property="og:locale:alternate" content="fr_CA" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="LG Sound Suite — Spatial Sound That Follows You" />
+<meta name="twitter:description" content="Interactive spatial-audio demo — hear the sound move around the room. Best with headphones." />
+<meta name="twitter:image" content="https://www.nextlatam.com/lg-sound-suite/og-image.jpg" />
+<!--
+  Embed shell. The whole experience lives inside #app, a fixed-aspect stage that
+  does NOT depend on page scroll, so it can be dropped into an LG.com iframe.
+  Fonts load in src/styles/tokens.css. TODO(Phase 4): self-host Onest for LG CSP /
+  privacy; currently Google Fonts for dev convenience.
+-->
+  <script type="module" crossorigin src="./assets/index-B1G2qB2h.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DlNaptQ4.css">
+</head>
+<body>
+  <!-- Single mount point. Everything is rendered here by src/main.js.
+       (No aria-live here — it would make a screen reader announce every chapter's
+       entire content on each swap; captions use their own scoped live regions.) -->
+  <div id="app" data-chapter="start"></div>
+</body>
+</html>
